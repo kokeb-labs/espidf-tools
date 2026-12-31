@@ -1,84 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="793" viewBox="0 0 1200 793" role="img" aria-labelledby="tool-map-title tool-map-desc" font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="793" viewBox="0 0 1200 793" role="img" aria-labelledby="tool-map-title tool-map-desc" font-family="'IBM Plex Sans', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
 <title id="tool-map-title">Two ways in, one configuration file</title>
 <desc id="tool-map-desc">Diagram: you run the commands, or ru-build runs generate_matrix.py and then build_app.sh in CI; the commands load settings through config_loader.sh, build_app.sh asks get_app_info.py for the source file, the commands run idf.py, and config_loader.sh, get_app_info.py and generate_matrix.py all read app_config.yml.</desc>
-<defs><marker id="fk-arrow-rail" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8893A2"/></marker></defs>
-<rect x="0.5" y="0.5" width="1199" height="792" rx="16" fill="#FFFFFF" stroke="#E2E7EE"/>
-<text x="32" y="46.8" font-size="16" font-weight="700" letter-spacing="1.2" fill="#7A360E">TOOLS</text>
-<text x="32" y="85.6" font-size="32" font-weight="700" fill="#0E1726">Two ways in, one configuration file</text>
-<text x="32" y="115.4" font-size="18" fill="#566070">Apps, ESP-IDF versions, build types and target are written once, in app_config.yml.</text>
-<rect x="32" y="131.4" width="1136" height="1" fill="#E2E7EE"/>
-<rect x="32" y="305.4" width="733.3" height="116" rx="16" fill="#FBEFE6" stroke="#E9C3A6" stroke-width="1.2"/>
-<path d="M197.3 245.4 L197.3 301.4" fill="none" stroke="#8893A2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fk-arrow-rail)"/>
-<path d="M1002.7 245.4 L1002.7 301.4" fill="none" stroke="#8893A2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fk-arrow-rail)"/>
-<path d="M833.3 195.4 L641.3 195.4 Q633.3 195.4 633.3 203.4 L633.3 301.4" fill="none" stroke="#8893A2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fk-arrow-rail)"/>
-<path d="M197.3 425.4 L197.3 481.4" fill="none" stroke="#8893A2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fk-arrow-rail)"/>
-<path d="M568 425.4 L568 481.4" fill="none" stroke="#8893A2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fk-arrow-rail)"/>
-<path d="M728.7 425.4 L728.7 523.4 Q728.7 531.4 736.7 531.4 L833.3 531.4" fill="none" stroke="#8893A2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fk-arrow-rail)"/>
-<path d="M197.3 581.4 L197.3 637.4" fill="none" stroke="#8893A2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#fk-arrow-rail)"/>
-<path d="M568 581.4 L568 637.4" fill="none" stroke="#8893A2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#fk-arrow-rail)"/>
-<path d="M1134.9 425.4 L1134.9 637.4" fill="none" stroke="#8893A2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#fk-arrow-rail)"/>
-<rect x="32" y="149.4" width="330.7" height="92" rx="12" fill="#E6F6F4" stroke="#0B7A72" stroke-width="1.4"/>
-<rect x="32" y="157.4" width="4" height="76" rx="2" fill="#0B7A72"/>
-<rect x="837.3" y="149.4" width="330.7" height="92" rx="12" fill="#F1F4F8" stroke="#64748B" stroke-width="1.4"/>
-<rect x="837.3" y="157.4" width="4" height="76" rx="2" fill="#64748B"/>
-<rect x="837.3" y="305.4" width="330.7" height="116" rx="12" fill="#FBEFE6" stroke="#9A4A17" stroke-width="1.4"/>
-<rect x="837.3" y="313.4" width="4" height="100" rx="2" fill="#9A4A17"/>
-<rect x="32" y="485.4" width="330.7" height="92" rx="12" fill="#FBEFE6" stroke="#9A4A17" stroke-width="1.4"/>
-<rect x="32" y="493.4" width="4" height="76" rx="2" fill="#9A4A17"/>
-<rect x="434.7" y="485.4" width="266.7" height="92" rx="12" fill="#FBEFE6" stroke="#9A4A17" stroke-width="1.4"/>
-<rect x="434.7" y="493.4" width="4" height="76" rx="2" fill="#9A4A17"/>
-<rect x="837.3" y="485.4" width="266.7" height="92" rx="12" fill="#F1F4F8" stroke="#64748B" stroke-width="1.4"/>
-<rect x="837.3" y="493.4" width="4" height="76" rx="2" fill="#64748B"/>
-<rect x="32" y="641.4" width="1136" height="89" rx="12" fill="#E6F6F4" stroke="#0B7A72" stroke-width="1.4"/>
-<rect x="32" y="649.4" width="4" height="73" rx="2" fill="#0B7A72"/>
-<text x="56" y="184.4" font-size="20" font-weight="700" fill="#0B5F59">You, in a terminal</text>
-<text x="56" y="215" font-size="17" fill="#2B3442">build, flash, monitor</text>
-<text x="861.3" y="184.4" font-size="20" font-weight="700" fill="#334155">ci-tools ru-build</text>
-<text x="861.3" y="215" font-size="17" fill="#2B3442">on every push</text>
-<rect x="48" y="350.4" width="122.2" height="26" rx="13" fill="#FBEFE6" stroke="#E9C3A6" stroke-width="1"/>
-<text x="56" y="368.5" font-size="16" font-weight="700" fill="#7A360E">build_app.sh</text>
-<rect x="178.2" y="350.4" width="122.3" height="26" rx="13" fill="#FBEFE6" stroke="#E9C3A6" stroke-width="1"/>
-<text x="186.2" y="368.5" font-size="16" font-weight="700" fill="#7A360E">flash_app.sh</text>
-<rect x="308.4" y="350.4" width="138.4" height="26" rx="13" fill="#FBEFE6" stroke="#E9C3A6" stroke-width="1"/>
-<text x="316.4" y="368.5" font-size="16" font-weight="700" fill="#7A360E">manage_idf.sh</text>
-<rect x="454.8" y="350.4" width="185.7" height="26" rx="13" fill="#FBEFE6" stroke="#E9C3A6" stroke-width="1"/>
-<text x="462.8" y="368.5" font-size="16" font-weight="700" fill="#7A360E">idf_flash_monitor.sh</text>
-<text x="48" y="334.4" font-size="17" font-weight="700" fill="#7A360E">COMMANDS</text>
-<text x="861.3" y="340.4" font-size="20" font-weight="700" fill="#7A360E">generate_matrix.py</text>
-<text x="861.3" y="371" font-size="17" fill="#2B3442">one CI job per app,</text>
-<text x="861.3" y="395.7" font-size="17" fill="#2B3442">IDF version, build type</text>
-<text x="56" y="520.4" font-size="20" font-weight="700" fill="#7A360E">config_loader.sh</text>
-<text x="56" y="551" font-size="17" fill="#2B3442">yq, or a grep fallback</text>
-<text x="458.7" y="520.4" font-size="20" font-weight="700" fill="#7A360E">get_app_info.py</text>
-<text x="458.7" y="551" font-size="17" fill="#2B3442">an app's source file</text>
-<text x="861.3" y="520.4" font-size="20" font-weight="700" fill="#334155">idf.py</text>
-<text x="861.3" y="551" font-size="17" fill="#2B3442">ESP-IDF in ~/esp</text>
-<text x="56" y="676.4" font-size="20" font-weight="700" fill="#0B5F59">app_config.yml</text>
-<text x="56" y="707" font-size="17" fill="#2B3442">apps, ESP-IDF versions, build types and target, in your ESP-IDF project</text>
+<defs><marker id="fk-arrow-rail" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6A6967"/></marker></defs>
+<rect x="0.5" y="0.5" width="1199" height="792" rx="16" fill="#FFFFFF" stroke="#D6D5D1"/>
+<text x="32" y="46.8" font-size="16" font-weight="700" letter-spacing="1.2" fill="#5A420D">TOOLS</text>
+<text x="32" y="85.6" font-size="32" font-weight="700" fill="#0B0B0C">Two ways in, one configuration file</text>
+<text x="32" y="115.4" font-size="18" fill="#4D4C4A">Apps, ESP-IDF versions, build types and target are written once, in app_config.yml.</text>
+<rect x="32" y="131.4" width="1136" height="1" fill="#D6D5D1"/>
+<rect x="32" y="305.4" width="733.3" height="116" rx="16" fill="#FBF1D9" stroke="#F6DFA6" stroke-width="1.2"/>
+<path d="M197.3 245.4 L197.3 301.4" fill="none" stroke="#6A6967" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fk-arrow-rail)"/>
+<path d="M1002.7 245.4 L1002.7 301.4" fill="none" stroke="#6A6967" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fk-arrow-rail)"/>
+<path d="M833.3 195.4 L641.3 195.4 Q633.3 195.4 633.3 203.4 L633.3 301.4" fill="none" stroke="#6A6967" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fk-arrow-rail)"/>
+<path d="M197.3 425.4 L197.3 481.4" fill="none" stroke="#6A6967" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fk-arrow-rail)"/>
+<path d="M568 425.4 L568 481.4" fill="none" stroke="#6A6967" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fk-arrow-rail)"/>
+<path d="M728.7 425.4 L728.7 523.4 Q728.7 531.4 736.7 531.4 L833.3 531.4" fill="none" stroke="#6A6967" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fk-arrow-rail)"/>
+<path d="M197.3 581.4 L197.3 637.4" fill="none" stroke="#6A6967" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#fk-arrow-rail)"/>
+<path d="M568 581.4 L568 637.4" fill="none" stroke="#6A6967" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#fk-arrow-rail)"/>
+<path d="M1134.9 425.4 L1134.9 637.4" fill="none" stroke="#6A6967" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" marker-end="url(#fk-arrow-rail)"/>
+<rect x="32" y="149.4" width="330.7" height="92" rx="12" fill="#E4F4F1" stroke="#0F7F71" stroke-width="1.4"/>
+<rect x="32" y="157.4" width="4" height="76" rx="2" fill="#0F7F71"/>
+<rect x="837.3" y="149.4" width="330.7" height="92" rx="12" fill="#F2F1EC" stroke="#6A6967" stroke-width="1.4"/>
+<rect x="837.3" y="157.4" width="4" height="76" rx="2" fill="#6A6967"/>
+<rect x="837.3" y="305.4" width="330.7" height="116" rx="12" fill="#FBF1D9" stroke="#7E5C12" stroke-width="1.4"/>
+<rect x="837.3" y="313.4" width="4" height="100" rx="2" fill="#7E5C12"/>
+<rect x="32" y="485.4" width="330.7" height="92" rx="12" fill="#FBF1D9" stroke="#7E5C12" stroke-width="1.4"/>
+<rect x="32" y="493.4" width="4" height="76" rx="2" fill="#7E5C12"/>
+<rect x="434.7" y="485.4" width="266.7" height="92" rx="12" fill="#FBF1D9" stroke="#7E5C12" stroke-width="1.4"/>
+<rect x="434.7" y="493.4" width="4" height="76" rx="2" fill="#7E5C12"/>
+<rect x="837.3" y="485.4" width="266.7" height="92" rx="12" fill="#F2F1EC" stroke="#6A6967" stroke-width="1.4"/>
+<rect x="837.3" y="493.4" width="4" height="76" rx="2" fill="#6A6967"/>
+<rect x="32" y="641.4" width="1136" height="89" rx="12" fill="#E4F4F1" stroke="#0F7F71" stroke-width="1.4"/>
+<rect x="32" y="649.4" width="4" height="73" rx="2" fill="#0F7F71"/>
+<text x="56" y="184.4" font-size="20" font-weight="700" fill="#0B5F54">You, in a terminal</text>
+<text x="56" y="215" font-size="17" fill="#33332F">build, flash, monitor</text>
+<text x="861.3" y="184.4" font-size="20" font-weight="700" fill="#33332F">ci-tools ru-build</text>
+<text x="861.3" y="215" font-size="17" fill="#33332F">on every push</text>
+<rect x="48" y="350.4" width="122.2" height="26" rx="13" fill="#FBF1D9" stroke="#F6DFA6" stroke-width="1"/>
+<text x="56" y="368.5" font-size="16" font-weight="700" fill="#5A420D">build_app.sh</text>
+<rect x="178.2" y="350.4" width="122.3" height="26" rx="13" fill="#FBF1D9" stroke="#F6DFA6" stroke-width="1"/>
+<text x="186.2" y="368.5" font-size="16" font-weight="700" fill="#5A420D">flash_app.sh</text>
+<rect x="308.4" y="350.4" width="138.4" height="26" rx="13" fill="#FBF1D9" stroke="#F6DFA6" stroke-width="1"/>
+<text x="316.4" y="368.5" font-size="16" font-weight="700" fill="#5A420D">manage_idf.sh</text>
+<rect x="454.8" y="350.4" width="185.7" height="26" rx="13" fill="#FBF1D9" stroke="#F6DFA6" stroke-width="1"/>
+<text x="462.8" y="368.5" font-size="16" font-weight="700" fill="#5A420D">idf_flash_monitor.sh</text>
+<text x="48" y="334.4" font-size="17" font-weight="700" fill="#5A420D">COMMANDS</text>
+<text x="861.3" y="340.4" font-size="20" font-weight="700" fill="#5A420D">generate_matrix.py</text>
+<text x="861.3" y="371" font-size="17" fill="#33332F">one CI job per app,</text>
+<text x="861.3" y="395.7" font-size="17" fill="#33332F">IDF version, build type</text>
+<text x="56" y="520.4" font-size="20" font-weight="700" fill="#5A420D">config_loader.sh</text>
+<text x="56" y="551" font-size="17" fill="#33332F">yq, or a grep fallback</text>
+<text x="458.7" y="520.4" font-size="20" font-weight="700" fill="#5A420D">get_app_info.py</text>
+<text x="458.7" y="551" font-size="17" fill="#33332F">an app's source file</text>
+<text x="861.3" y="520.4" font-size="20" font-weight="700" fill="#33332F">idf.py</text>
+<text x="861.3" y="551" font-size="17" fill="#33332F">ESP-IDF in ~/esp</text>
+<text x="56" y="676.4" font-size="20" font-weight="700" fill="#0B5F54">app_config.yml</text>
+<text x="56" y="707" font-size="17" fill="#33332F">apps, ESP-IDF versions, build types and target, in your ESP-IDF project</text>
 <rect x="177.9" y="261.4" width="39" height="24" rx="12" fill="#FFFFFF"/>
-<text x="197.3" y="279.2" font-size="16" font-weight="500" text-anchor="middle" fill="#566070">run</text>
+<text x="197.3" y="279.2" font-size="16" font-weight="500" text-anchor="middle" fill="#4D4C4A">run</text>
 <rect x="974.8" y="261.4" width="55.7" height="24" rx="12" fill="#FFFFFF"/>
-<text x="1002.7" y="279.2" font-size="16" font-weight="500" text-anchor="middle" fill="#566070">1 first</text>
+<text x="1002.7" y="279.2" font-size="16" font-weight="500" text-anchor="middle" fill="#4D4C4A">1 first</text>
 <rect x="656.4" y="183.4" width="170.3" height="24" rx="12" fill="#FFFFFF"/>
-<text x="741.5" y="201.2" font-size="16" font-weight="500" text-anchor="middle" fill="#566070">2 then build_app.sh</text>
+<text x="741.5" y="201.2" font-size="16" font-weight="500" text-anchor="middle" fill="#4D4C4A">2 then build_app.sh</text>
 <rect x="163.4" y="441.4" width="67.9" height="24" rx="12" fill="#FFFFFF"/>
-<text x="197.3" y="459.2" font-size="16" font-weight="500" text-anchor="middle" fill="#566070">source</text>
+<text x="197.3" y="459.2" font-size="16" font-weight="500" text-anchor="middle" fill="#4D4C4A">source</text>
 <rect x="510.7" y="441.4" width="114.7" height="24" rx="12" fill="#FFFFFF"/>
-<text x="568" y="459.2" font-size="16" font-weight="500" text-anchor="middle" fill="#566070">build_app.sh</text>
+<text x="568" y="459.2" font-size="16" font-weight="500" text-anchor="middle" fill="#4D4C4A">build_app.sh</text>
 <rect x="168.4" y="597.4" width="57.8" height="24" rx="12" fill="#FFFFFF"/>
-<text x="197.3" y="615.2" font-size="16" font-weight="500" text-anchor="middle" fill="#566070">reads</text>
+<text x="197.3" y="615.2" font-size="16" font-weight="500" text-anchor="middle" fill="#4D4C4A">reads</text>
 <rect x="539.1" y="597.4" width="57.8" height="24" rx="12" fill="#FFFFFF"/>
-<text x="568" y="615.2" font-size="16" font-weight="500" text-anchor="middle" fill="#566070">reads</text>
+<text x="568" y="615.2" font-size="16" font-weight="500" text-anchor="middle" fill="#4D4C4A">reads</text>
 <rect x="1106" y="466.4" width="57.8" height="24" rx="12" fill="#FFFFFF"/>
-<text x="1134.9" y="484.2" font-size="16" font-weight="500" text-anchor="middle" fill="#566070">reads</text>
-<rect x="32" y="742.8" width="14" height="14" rx="4" fill="#E6F6F4" stroke="#0B7A72" stroke-width="1.4"/>
-<text x="54" y="757.4" font-size="16" fill="#566070">yours</text>
-<rect x="123.1" y="742.8" width="14" height="14" rx="4" fill="#FBEFE6" stroke="#9A4A17" stroke-width="1.4"/>
-<text x="145.1" y="757.4" font-size="16" fill="#566070">script in espidf-tools</text>
-<rect x="334.5" y="742.8" width="14" height="14" rx="4" fill="#F1F4F8" stroke="#64748B" stroke-width="1.4"/>
-<text x="356.5" y="757.4" font-size="16" fill="#566070">ESP-IDF and CI</text>
-<path d="M503.5 750.8L533.5 750.8" fill="none" stroke="#8893A2" stroke-width="2.2" marker-end="url(#fk-arrow-rail)"/>
-<text x="547.5" y="757.4" font-size="16" fill="#566070">runs</text>
-<path d="M606.9 750.8L636.9 750.8" fill="none" stroke="#8893A2" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#fk-arrow-rail)"/>
-<text x="650.9" y="757.4" font-size="16" fill="#566070">reads</text>
+<text x="1134.9" y="484.2" font-size="16" font-weight="500" text-anchor="middle" fill="#4D4C4A">reads</text>
+<rect x="32" y="742.8" width="14" height="14" rx="4" fill="#E4F4F1" stroke="#0F7F71" stroke-width="1.4"/>
+<text x="54" y="757.4" font-size="16" fill="#4D4C4A">yours</text>
+<rect x="123.1" y="742.8" width="14" height="14" rx="4" fill="#FBF1D9" stroke="#7E5C12" stroke-width="1.4"/>
+<text x="145.1" y="757.4" font-size="16" fill="#4D4C4A">script in espidf-tools</text>
+<rect x="334.5" y="742.8" width="14" height="14" rx="4" fill="#F2F1EC" stroke="#6A6967" stroke-width="1.4"/>
+<text x="356.5" y="757.4" font-size="16" fill="#4D4C4A">ESP-IDF and CI</text>
+<path d="M503.5 750.8L533.5 750.8" fill="none" stroke="#6A6967" stroke-width="2.2" marker-end="url(#fk-arrow-rail)"/>
+<text x="547.5" y="757.4" font-size="16" fill="#4D4C4A">runs</text>
+<path d="M606.9 750.8L636.9 750.8" fill="none" stroke="#6A6967" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#fk-arrow-rail)"/>
+<text x="650.9" y="757.4" font-size="16" fill="#4D4C4A">reads</text>
 </svg>
