@@ -35,7 +35,7 @@ Without `--project-path` the script looks for `examples/esp32/app_config.yml`, `
 {"include": [
   {"idf_version": "release/v5.5", "idf_version_docker": "release-v5.5", "idf_version_file": "release_v5_5",
    "build_type": "Debug", "app_name": "gpio_test", "target": "esp32c6", "config_source": "global",
-   "idf_ref": "release/v5.5", "idf_status": "maintenance"}
+   "idf_ref": "v5.5.7", "idf_status": "maintenance"}
 ]}
 ```
 

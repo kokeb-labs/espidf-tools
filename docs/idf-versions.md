@@ -19,13 +19,13 @@ target_sets:
 
 versions:
   - {version: release/v6.1, status: service, ci: full, targets: v5.5, preview: v6.1-pre, released: "2026-08-27"}
-  - {version: release/v5.5, status: maintenance, ci: pr, targets: v5.5, preview: v5.5-pre, released: "2025-07-21"}
+  - {version: release/v5.5, ref: v5.5.7, status: maintenance, ci: pr, targets: v5.5, preview: v5.5-pre, released: "2025-07-21"}
 ```
 
 | Key | Required | Meaning |
 | --- | --- | --- |
 | `version` | yes | The name `app_config.yml`, the build folders and `manage_idf.sh` use: a release branch (`release/v6.1`) or a tag (`v6.0.3`) |
-| `ref` | no | The git branch or tag cloned; default: `version` |
+| `ref` | no | The git branch or tag cloned; default: `version` (see [Taking a patch release](#taking-a-patch-release)) |
 | `status` | yes | `service`, `maintenance`, `eol` or `preview` (see [Support periods](#support-periods)) |
 | `ci` | yes | `pr`: built on every CI run; `full`: built on tags, schedules and manual runs only; `none`: never built by CI in any scope (it can still be installed). Exactly one version is `pr` |
 | `targets` | yes | A target set: the chips the version supports as stable |
@@ -52,6 +52,23 @@ with a warning, and its targets are not checked. A tag such as `v6.0.3` takes it
 
 When a version leaves service or reaches end of life, change its `status`; `check` warns when a status is behind
 the support policy for today's date. An `eol` version cannot have `ci: pr` or `full`.
+
+## Taking a patch release
+
+The `ci: pr` version has a `ref`: the tag of its latest patch release, `v5.5.7` for `release/v5.5`. Every build
+then uses the same sources, and a build cache stays valid until the tag moves. The name `release/v5.5` stays in
+`app_config.yml`, in the build folders and in `~/esp/esp-idf-release-v5.5`.
+
+When Espressif publishes a patch release:
+
+1. Read its release notes for security fixes, and change `ref` in `idf_versions.yml` to the new tag.
+2. `python3 idf_versions.py check`, then `./tests/test_scripts.sh`.
+3. Add a changelog entry and release; each project gets the new sources when it bumps the `scripts` submodule.
+4. On a workstation, `./scripts/manage_idf.sh update release/v5.5` moves an installed checkout to the tag.
+
+Versions without a `ref` (`release/v6.1` today) are cloned from the tip of their branch, which shows coming
+breakage early. The `docker` mode of ci-tools `ru-build` does not read `ref`: it uses the image
+`espressif/idf:release-v5.5`, which Espressif rebuilds from the branch.
 
 ## Support periods
 

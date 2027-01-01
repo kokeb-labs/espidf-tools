@@ -6,7 +6,8 @@ How GitHub Actions builds every app with these scripts, through the reusable wor
 `@v1`:
 
 1. `generate_matrix.py` for the matrix, with `--ci-scope auto` when the scripts have it (see below);
-2. for each entry, inside the `espressif/idf:<idf_version_docker>` image,
+2. for each entry, with the ESP-IDF of its `idf_ref` (see [ESP-IDF versions](idf-versions.md)) installed on the
+   runner, or inside the `espressif/idf:<idf_version_docker>` image with `idf_install: docker`,
    `build_app.sh --project-path <project_dir> <app> <build_type> <idf_version>`;
 3. an upload of `<project_dir>/build*` (the `builds/` folder) as `fw-<app>-<idf>-<build type>`;
 4. on pull requests, a size table from each build's `size.info` and `size.txt`.
