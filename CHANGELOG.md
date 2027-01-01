@@ -8,6 +8,8 @@ the next release a major one.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-31
+
 ### Added
 
 - `idf_versions.yml`: every ESP-IDF version the scripts know, one line each (git ref, stable and preview chips,
