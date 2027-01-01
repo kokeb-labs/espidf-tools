@@ -82,7 +82,7 @@
     
       
     
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/plex-sans-400.woff2">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/kb-sans-400.woff2">
   <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts-2.css">
   <noscript><link rel="stylesheet" href="../assets/kokeb/fonts-2.css"></noscript>
 
@@ -699,6 +699,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#taking-a-patch-release" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Taking a patch release
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#support-periods" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -932,6 +943,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#taking-a-patch-release" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Taking a patch release
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#support-periods" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -1004,7 +1026,7 @@ it supports, where it is in Espressif's support periods, and whether CI builds i
 </span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>
 </span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="nt">versions</span><span class="p">:</span>
 </span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">version</span><span class="p">:</span><span class="w"> </span><span class="nv">release/v6.1</span><span class="p p-Indicator">,</span><span class="nt"> status</span><span class="p">:</span><span class="w"> </span><span class="nv">service</span><span class="p p-Indicator">,</span><span class="nt"> ci</span><span class="p">:</span><span class="w"> </span><span class="nv">full</span><span class="p p-Indicator">,</span><span class="nt"> targets</span><span class="p">:</span><span class="w"> </span><span class="nv">v5.5</span><span class="p p-Indicator">,</span><span class="nt"> preview</span><span class="p">:</span><span class="w"> </span><span class="nv">v6.1-pre</span><span class="p p-Indicator">,</span><span class="nt"> released</span><span class="p">:</span><span class="w"> </span><span class="s">"2026-08-27"</span><span class="p p-Indicator">}</span>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">version</span><span class="p">:</span><span class="w"> </span><span class="nv">release/v5.5</span><span class="p p-Indicator">,</span><span class="nt"> status</span><span class="p">:</span><span class="w"> </span><span class="nv">maintenance</span><span class="p p-Indicator">,</span><span class="nt"> ci</span><span class="p">:</span><span class="w"> </span><span class="nv">pr</span><span class="p p-Indicator">,</span><span class="nt"> targets</span><span class="p">:</span><span class="w"> </span><span class="nv">v5.5</span><span class="p p-Indicator">,</span><span class="nt"> preview</span><span class="p">:</span><span class="w"> </span><span class="nv">v5.5-pre</span><span class="p p-Indicator">,</span><span class="nt"> released</span><span class="p">:</span><span class="w"> </span><span class="s">"2025-07-21"</span><span class="p p-Indicator">}</span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">version</span><span class="p">:</span><span class="w"> </span><span class="nv">release/v5.5</span><span class="p p-Indicator">,</span><span class="nt"> ref</span><span class="p">:</span><span class="w"> </span><span class="nv">v5.5.7</span><span class="p p-Indicator">,</span><span class="nt"> status</span><span class="p">:</span><span class="w"> </span><span class="nv">maintenance</span><span class="p p-Indicator">,</span><span class="nt"> ci</span><span class="p">:</span><span class="w"> </span><span class="nv">pr</span><span class="p p-Indicator">,</span><span class="nt"> targets</span><span class="p">:</span><span class="w"> </span><span class="nv">v5.5</span><span class="p p-Indicator">,</span><span class="nt"> preview</span><span class="p">:</span><span class="w"> </span><span class="nv">v5.5-pre</span><span class="p p-Indicator">,</span><span class="nt"> released</span><span class="p">:</span><span class="w"> </span><span class="s">"2025-07-21"</span><span class="p p-Indicator">}</span>
 </span></code></pre></div>
 <table>
 <thead>
@@ -1023,7 +1045,7 @@ it supports, where it is in Espressif's support periods, and whether CI builds i
 <tr>
 <td><code>ref</code></td>
 <td>no</td>
-<td>The git branch or tag cloned; default: <code>version</code></td>
+<td>The git branch or tag cloned; default: <code>version</code> (see <a href="#taking-a-patch-release">Taking a patch release</a>)</td>
 </tr>
 <tr>
 <td><code>status</code></td>
@@ -1070,6 +1092,20 @@ with a warning, and its targets are not checked. A tag such as <code>v6.0.3</cod
 </ol>
 <p>When a version leaves service or reaches end of life, change its <code>status</code>; <code>check</code> warns when a status is behind
 the support policy for today's date. An <code>eol</code> version cannot have <code>ci: pr</code> or <code>full</code>.</p>
+<h2 id="taking-a-patch-release">Taking a patch release<a class="headerlink" href="#taking-a-patch-release" title="Permanent link">&para;</a></h2>
+<p>The <code>ci: pr</code> version has a <code>ref</code>: the tag of its latest patch release, <code>v5.5.7</code> for <code>release/v5.5</code>. Every build
+then uses the same sources, and a build cache stays valid until the tag moves. The name <code>release/v5.5</code> stays in
+<code>app_config.yml</code>, in the build folders and in <code>~/esp/esp-idf-release-v5.5</code>.</p>
+<p>When Espressif publishes a patch release:</p>
+<ol>
+<li>Read its release notes for security fixes, and change <code>ref</code> in <code>idf_versions.yml</code> to the new tag.</li>
+<li><code>python3 idf_versions.py check</code>, then <code>./tests/test_scripts.sh</code>.</li>
+<li>Add a changelog entry and release; each project gets the new sources when it bumps the <code>scripts</code> submodule.</li>
+<li>On a workstation, <code>./scripts/manage_idf.sh update release/v5.5</code> moves an installed checkout to the tag.</li>
+</ol>
+<p>Versions without a <code>ref</code> (<code>release/v6.1</code> today) are cloned from the tip of their branch, which shows coming
+breakage early. The <code>docker</code> mode of ci-tools <code>ru-build</code> does not read <code>ref</code>: it uses the image
+<code>espressif/idf:release-v5.5</code>, which Espressif rebuilds from the branch.</p>
 <h2 id="support-periods">Support periods<a class="headerlink" href="#support-periods" title="Permanent link">&para;</a></h2>
 <p>Espressif supports each major or minor release for 30 months from its x.y.0 release: 12 months of service (bug
 fixes, recommended for new work), then 18 months of maintenance (high-severity and security fixes only), then end

@@ -82,7 +82,7 @@
     
       
     
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/plex-sans-400.woff2">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="../assets/kokeb/kb-sans-400.woff2">
   <link rel="stylesheet" media="print" onload="this.media='all'" href="../assets/kokeb/fonts-2.css">
   <noscript><link rel="stylesheet" href="../assets/kokeb/fonts-2.css"></noscript>
 
@@ -1169,7 +1169,8 @@
 <code>@v1</code>:</p>
 <ol>
 <li><code>generate_matrix.py</code> for the matrix, with <code>--ci-scope auto</code> when the scripts have it (see below);</li>
-<li>for each entry, inside the <code>espressif/idf:&lt;idf_version_docker&gt;</code> image,
+<li>for each entry, with the ESP-IDF of its <code>idf_ref</code> (see <a href="../idf-versions/">ESP-IDF versions</a>) installed on the
+   runner, or inside the <code>espressif/idf:&lt;idf_version_docker&gt;</code> image with <code>idf_install: docker</code>,
    <code>build_app.sh --project-path &lt;project_dir&gt; &lt;app&gt; &lt;build_type&gt; &lt;idf_version&gt;</code>;</li>
 <li>an upload of <code>&lt;project_dir&gt;/build*</code> (the <code>builds/</code> folder) as <code>fw-&lt;app&gt;-&lt;idf&gt;-&lt;build type&gt;</code>;</li>
 <li>on pull requests, a size table from each build's <code>size.info</code> and <code>size.txt</code>.</li>
