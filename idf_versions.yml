@@ -9,7 +9,8 @@
 #
 # Version keys:
 #   version   the name app_config.yml, build folders and `manage_idf.sh` use (a release branch or a tag)
-#   ref       the git branch or tag cloned; default: version
+#   ref       the git branch or tag cloned; default: version. The ci: pr version names its latest patch tag, so
+#             every build uses the same sources; move it with each ESP-IDF patch release
 #   status    service | maintenance | eol | preview  (Espressif support periods: 12 months of service, then 18 of
 #             maintenance, then end of life, from the x.y.0 release date)
 #   ci        pr   built on every CI run (pull requests, pushes, tags, schedules); keep exactly one
@@ -32,6 +33,7 @@ target_sets:
 versions:
   - {version: release/v6.1, status: service, ci: full, targets: v5.5, preview: v6.1-pre, released: "2026-08-27"}
   - {version: release/v6.0, status: service, ci: none, targets: v5.5, preview: v5.5-pre, released: "2026-03-20"}
-  - {version: release/v5.5, status: maintenance, ci: pr, targets: v5.5, preview: v5.5-pre, released: "2025-07-21"}
+  # yamllint disable-line rule:line-length
+  - {version: release/v5.5, ref: v5.5.7, status: maintenance, ci: pr, targets: v5.5, preview: v5.5-pre, released: "2025-07-21"}
   - {version: release/v5.4, status: maintenance, ci: none, targets: v5.3, preview: v5.3-pre, released: "2025-01-04"}
   - {version: release/v5.3, status: maintenance, ci: none, targets: v5.3, preview: v5.3-pre, released: "2024-07-25"}

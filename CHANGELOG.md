@@ -25,6 +25,11 @@ the next release a major one.
 
 ### Changed
 
+- ESP-IDF `release/v5.5` is cloned at the patch release v5.5.7 (`ref: v5.5.7` in `idf_versions.yml`) instead of the
+  moving tip of the branch. v5.5.7 has the security fixes of Mbed TLS 3.6.8, and every build now uses the same
+  sources. The name `release/v5.5` stays in `app_config.yml` and in the folder names; `manage_idf.sh update
+  release/v5.5` moves an installed checkout to the tag. `docs/idf-versions.md` says how to take the next patch
+  release.
 - `build_app.sh` stops with an error when the exported ESP-IDF is another major.minor than the version asked
   for. Before, it built with whatever was exported, in a folder named for the version asked for.
 - `manage_idf.sh install` and `setup_common.sh install_esp_idf` without any version in `app_config.yml` install

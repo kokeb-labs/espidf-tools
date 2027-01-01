@@ -55,7 +55,7 @@ assert_eq() {
 make_project() {
     local project="$1"
     mkdir -p "$project/scripts"
-    cp "$ROOT"/*.sh "$ROOT"/*.py "$project/scripts/"
+    cp "$ROOT"/*.sh "$ROOT"/*.py "$ROOT/idf_versions.yml" "$project/scripts/"
     cat > "$project/app_config.yml" <<'EOF'
 ---
 version: "1.0"
@@ -314,7 +314,8 @@ test_idf_install_from_app_config_uses_its_target() {
         || fail "install failed: $out" || return 1
     local log
     log=$(cat "$FAKE_GIT_LOG")
-    assert_contains "$log" "--branch release/v5.5" || return 1
+    # The ref of idf_versions.yml (a patch tag), in the folder named for the version.
+    assert_contains "$log" "--branch $(python3 "$ROOT/idf_versions.py" get release/v5.5 ref)" || return 1
     assert_contains "$log" "--branch release/v5.4" || return 1
     assert_not_contains "$log" "--depth" || return 1
     assert_contains "$log" "install.sh esp32c6" || return 1
@@ -489,7 +490,7 @@ test_idf_helpers_major_minor() {
     assert_eq "$out" "6.1
 6.0
 5.5
-ref:release/v5.5 v6.0.3 master
+ref:$(python3 "$ROOT/idf_versions.py" get release/v5.5 ref) v6.0.3 master
 default:$(python3 "$ROOT/idf_versions.py" default)"
 }
 
@@ -505,6 +506,17 @@ test_versions_file_checks_clean() {
     a=$(IDF_VERSIONS_NO_YAML=1 python3 "$ROOT/idf_versions.py" list --format json)
     b=$(python3 "$ROOT/idf_versions.py" list --format json)
     assert_eq "$a" "$b"
+}
+
+test_versions_file_pr_version_is_a_patch_tag() {
+    # Every run builds the ci: pr version: its ref is a patch tag of its own release line, not a moving branch.
+    local version ref
+    version=$(python3 "$ROOT/idf_versions.py" default)
+    ref=$(python3 "$ROOT/idf_versions.py" get "$version" ref)
+    case "$ref" in
+        "${version#release/}".[0-9]*) ;;
+        *) fail "$version has the ref $ref, want a tag ${version#release/}.<patch>"; return 1 ;;
+    esac
 }
 
 test_versions_file_check_rejects_bad_files() {
@@ -584,15 +596,16 @@ test_matrix_ci_scope_pr_and_full() {
     make_project "$TEST_TMP/proj"
     # gpio_test: release/v5.5 (ci: pr) and release/v6.1 (ci: full); adc_test: only release/v5.4 (ci: none).
     sed -i.bak 's#\["release/v5.5", "release/v5.4"\]#["release/v5.5", "release/v6.1"]#' "$TEST_TMP/proj/app_config.yml"
-    local pr full all err
+    local pr full all err ref
+    ref=$(python3 "$ROOT/idf_versions.py" get release/v5.5 ref)
     pr=$(python3 "$ROOT/generate_matrix.py" -p "$TEST_TMP/proj" --ci-scope pr 2>/dev/null | matrix_rows)
     full=$(python3 "$ROOT/generate_matrix.py" -p "$TEST_TMP/proj" --ci-scope full 2>/dev/null | matrix_rows)
     all=$(python3 "$ROOT/generate_matrix.py" -p "$TEST_TMP/proj" | matrix_rows)
     err=$(python3 "$ROOT/generate_matrix.py" -p "$TEST_TMP/proj" --ci-scope full 2>&1 >/dev/null)
-    assert_eq "$pr" "gpio_test release/v5.5 release/v5.5 Debug
-gpio_test release/v5.5 release/v5.5 Release" || return 1
-    assert_eq "$full" "gpio_test release/v5.5 release/v5.5 Debug
-gpio_test release/v5.5 release/v5.5 Release
+    assert_eq "$pr" "gpio_test release/v5.5 $ref Debug
+gpio_test release/v5.5 $ref Release" || return 1
+    assert_eq "$full" "gpio_test release/v5.5 $ref Debug
+gpio_test release/v5.5 $ref Release
 gpio_test release/v6.1 release/v6.1 Debug" || return 1
     assert_contains "$err" "release/v5.4 has ci: none in idf_versions.yml: not built" || return 1
     # No scope: every listed version, ci: none included, no new fields (the 1.0.0 output).
